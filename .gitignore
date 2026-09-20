@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Media / outputs
+*.mp4
+*.wav
+*.mp3
+SONUC*.mp4
+ai_music.wav
+
+# Models
+*.pt
+*.pth
+*.bin
+
+.DS_Store
+.vscode/
+.idea/

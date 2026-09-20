@@ -1,0 +1,8 @@
+torch
+transformers
+pillow
+scipy
+moviepy
+av
+# AudioCraft / MusicGen — Colab'da genellikle:
+# pip install -U git+https://github.com/facebookresearch/audiocraft.git
